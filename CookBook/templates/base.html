@@ -1,0 +1,35 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}CookBook{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+    <div class="site-header">
+        <div class="logo">CookBook</div>
+        <nav>
+            <a href="#">Головна</a>
+            <a href="#">Рецепти</a>
+            <a href="#">Генератор Рецептів</a>
+            <a href="#">Контакти</a>
+        </nav>
+    </div>
+
+    {% block content %}{% endblock %}
+
+    <div class="site-footer">
+        <div class="footer-content">
+            <div>© 2025 Кулінарна Книга</div>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Контакти</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
